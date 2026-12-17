@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
+<title id="t">Rolando Andrés</title>
+<desc id="d">Ingeniero en Ciencias Computacionales y electromecánico automotriz. Guayaquil, Ecuador. Un engranaje con una red neuronal en su interior.</desc>
+<style>
+text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
+.m{font-family:ui-monospace,"Cascadia Code",Consolas,Menlo,monospace}
+.g1{animation:r 60s linear infinite}.g2{animation:r 37.5s linear infinite reverse}
+.n{fill:#5eead4;animation:p 3s ease-in-out infinite}
+@keyframes r{to{transform:rotate(360deg)}}
+@keyframes p{0%,100%{opacity:.55}50%{opacity:1}}
+@media (prefers-reduced-motion:reduce){.g1,.g2,.n{animation:none}}
+</style>
+<defs><linearGradient id="b" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1524"/><stop offset="1" stop-color="#13283d"/></linearGradient>
+<linearGradient id="o" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#fbbf4a"/><stop offset="1" stop-color="#ea7c1c"/></linearGradient>
+<pattern id="q" width="34" height="34" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" fill="#fff" opacity=".07"/></pattern>
+<clipPath id="c"><rect width="1200" height="340" rx="18"/></clipPath></defs>
+<g clip-path="url(#c)"><rect width="1200" height="340" fill="url(#b)"/><rect width="1200" height="340" fill="url(#q)"/>
+<g transform="translate(945 170)"><path class="g1" fill="url(#o)" fill-rule="evenodd" d="M112.2,-13.3L133.6,-10.0L133.6,10.0L112.2,13.3L108.8,30.7L127.3,41.9L119.6,60.4L98.6,55.2L88.7,70.0L101.6,87.4L87.4,101.6L70.0,88.7L55.2,98.6L60.4,119.6L41.9,127.3L30.7,108.8L13.3,112.2L10.0,133.6L-10.0,133.6L-13.3,112.2L-30.7,108.8L-41.9,127.3L-60.4,119.6L-55.2,98.6L-70.0,88.7L-87.4,101.6L-101.6,87.4L-88.7,70.0L-98.6,55.2L-119.6,60.4L-127.3,41.9L-108.8,30.7L-112.2,13.3L-133.6,10.0L-133.6,-10.0L-112.2,-13.3L-108.8,-30.7L-127.3,-41.9L-119.6,-60.4L-98.6,-55.2L-88.7,-70.0L-101.6,-87.4L-87.4,-101.6L-70.0,-88.7L-55.2,-98.6L-60.4,-119.6L-41.9,-127.3L-30.7,-108.8L-13.3,-112.2L-10.0,-133.6L10.0,-133.6L13.3,-112.2L30.7,-108.8L41.9,-127.3L60.4,-119.6L55.2,-98.6L70.0,-88.7L87.4,-101.6L101.6,-87.4L88.7,-70.0L98.6,-55.2L119.6,-60.4L127.3,-41.9L108.8,-30.7ZM88,0A88,88 0 1 0 -88,0A88,88 0 1 0 88,0Z"/>
+<g stroke="#5eead4" stroke-opacity=".38" stroke-width="1.6"><line x1="-52" y1="-34" x2="0" y2="-51"/><line x1="-52" y1="-34" x2="0" y2="-17"/><line x1="-52" y1="-34" x2="0" y2="17"/><line x1="-52" y1="-34" x2="0" y2="51"/><line x1="-52" y1="0" x2="0" y2="-51"/><line x1="-52" y1="0" x2="0" y2="-17"/><line x1="-52" y1="0" x2="0" y2="17"/><line x1="-52" y1="0" x2="0" y2="51"/><line x1="-52" y1="34" x2="0" y2="-51"/><line x1="-52" y1="34" x2="0" y2="-17"/><line x1="-52" y1="34" x2="0" y2="17"/><line x1="-52" y1="34" x2="0" y2="51"/><line x1="0" y1="-51" x2="52" y2="-20"/><line x1="0" y1="-51" x2="52" y2="20"/><line x1="0" y1="-17" x2="52" y2="-20"/><line x1="0" y1="-17" x2="52" y2="20"/><line x1="0" y1="17" x2="52" y2="-20"/><line x1="0" y1="17" x2="52" y2="20"/><line x1="0" y1="51" x2="52" y2="-20"/><line x1="0" y1="51" x2="52" y2="20"/></g><circle class="n" style="animation-delay:0.0s" cx="-52" cy="-34" r="6.5"/><circle class="n" style="animation-delay:0.0s" cx="-52" cy="0" r="6.5"/><circle class="n" style="animation-delay:0.0s" cx="-52" cy="34" r="6.5"/><circle class="n" style="animation-delay:0.5s" cx="0" cy="-51" r="6.5"/><circle class="n" style="animation-delay:0.5s" cx="0" cy="-17" r="6.5"/><circle class="n" style="animation-delay:0.5s" cx="0" cy="17" r="6.5"/><circle class="n" style="animation-delay:0.5s" cx="0" cy="51" r="6.5"/><circle class="n" style="animation-delay:1.0s" cx="52" cy="-20" r="6.5"/><circle class="n" style="animation-delay:1.0s" cx="52" cy="20" r="6.5"/></g>
+<g transform="translate(1125 266)"><path class="g2" fill="#47627d" fill-rule="evenodd" d="M51.1,-9.7L65.5,-7.9L65.5,7.9L51.1,9.7L47.1,22.1L57.6,32.2L48.4,44.9L35.6,37.9L25.1,45.6L27.7,59.9L12.8,64.8L6.5,51.6L-6.5,51.6L-12.8,64.8L-27.7,59.9L-25.1,45.6L-35.6,37.9L-48.4,44.9L-57.6,32.2L-47.1,22.1L-51.1,9.7L-65.5,7.9L-65.5,-7.9L-51.1,-9.7L-47.1,-22.1L-57.6,-32.2L-48.4,-44.9L-35.6,-37.9L-25.1,-45.6L-27.7,-59.9L-12.8,-64.8L-6.5,-51.6L6.5,-51.6L12.8,-64.8L27.7,-59.9L25.1,-45.6L35.6,-37.9L48.4,-44.9L57.6,-32.2L47.1,-22.1ZM24,0A24,24 0 1 0 -24,0A24,24 0 1 0 24,0Z"/></g>
+<text class="m" x="70" y="92" font-size="20" fill="#fbbf4a">rolansor / BenderClon</text>
+<text x="66" y="165" font-size="68" font-weight="700" fill="#f8fafc">Rolando Andrés</text>
+<text x="70" y="214" font-size="25" fill="#d5dfea">Ingeniero en Ciencias Computacionales</text>
+<text x="70" y="248" font-size="25" fill="#d5dfea">Electromecánico automotriz</text>
+<text x="70" y="292" font-size="19" fill="#93a8bd">Guayaquil, Ecuador</text>
+</g></svg>
