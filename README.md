@@ -1,10 +1,10 @@
 <p align="center">
-  <img src="assets/banner.svg" alt="Rolando Andrés: ingeniero en Ciencias Computacionales y electromecánico automotriz, Guayaquil, Ecuador" width="100%">
+  <img src="assets/banner.svg" alt="Rolando Andrés: ingeniero en Ciencias Computacionales, electromecánico automotriz y futuro CPA, Guayaquil, Ecuador" width="100%">
 </p>
 
 ### Hola, soy Rolando Andrés 👋
 
-Soy ingeniero en Ciencias Computacionales y electromecánico automotriz. Dirijo una empresa de repuestos en Guayaquil y programo mucho: casi todo lo que hago nace de un problema real del taller, del mostrador o de los trámites con el SRI.
+Soy ingeniero en Ciencias Computacionales, electromecánico automotriz y futuro CPA (Contador Público Autorizado). Dirijo una empresa de repuestos en Guayaquil y programo mucho: casi todo lo que hago nace de un problema real del taller, del mostrador o de los trámites con el SRI.
 
 Me apasionan la inteligencia artificial y el orden. En los juegos me encuentras como **BenderClon**.
 

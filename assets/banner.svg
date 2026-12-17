@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-labelledby="t d">
 <title id="t">Rolando Andrés</title>
-<desc id="d">Ingeniero en Ciencias Computacionales y electromecánico automotriz. Guayaquil, Ecuador. Un engranaje con una red neuronal en su interior.</desc>
+<desc id="d">Ingeniero en Ciencias Computacionales, electromecánico automotriz y futuro CPA. Guayaquil, Ecuador. Un engranaje con una red neuronal en su interior.</desc>
 <style>
 text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
 .m{font-family:ui-monospace,"Cascadia Code",Consolas,Menlo,monospace}
@@ -21,6 +21,6 @@ text{font-family:"Segoe UI",-apple-system,"Helvetica Neue",Arial,sans-serif}
 <text class="m" x="70" y="92" font-size="20" fill="#fbbf4a">rolansor / BenderClon</text>
 <text x="66" y="165" font-size="68" font-weight="700" fill="#f8fafc">Rolando Andrés</text>
 <text x="70" y="214" font-size="25" fill="#d5dfea">Ingeniero en Ciencias Computacionales</text>
-<text x="70" y="248" font-size="25" fill="#d5dfea">Electromecánico automotriz</text>
+<text x="70" y="248" font-size="25" fill="#d5dfea">Electromecánico automotriz · Futuro CPA</text>
 <text x="70" y="292" font-size="19" fill="#93a8bd">Guayaquil, Ecuador</text>
 </g></svg>
